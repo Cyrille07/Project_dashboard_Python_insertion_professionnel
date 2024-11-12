@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_384d216a756edee018532e0fce38d5aa {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_384d216a756edee018532e0fce38d5aa" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_384d216a756edee018532e0fce38d5aa = L.map(
+                "map_384d216a756edee018532e0fce38d5aa",
+                {
+                    center: [46.539758, 2.430331],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_56ff548792829e44456d67149c0a7692 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_56ff548792829e44456d67149c0a7692.addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            var marker_35d19ca18826e9b414d6d6ce4f41aaac = L.marker(
+                [48.841, 2.396],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_35d19ca18826e9b414d6d6ce4f41aaac.bindTooltip(
+                `<div>
+                     Paris 3 - Sorbonne Nouvelle
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_22e0283d49a3e0beb6f03d59f0b61a20 = L.marker(
+                [48.856, 2.351],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_22e0283d49a3e0beb6f03d59f0b61a20.bindTooltip(
+                `<div>
+                     Sorbonne Université
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_dd68edf399e95b12d0dc5e7f1d8a9303 = L.marker(
+                [48.826, 2.38],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_dd68edf399e95b12d0dc5e7f1d8a9303.bindTooltip(
+                `<div>
+                     Université de Paris
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_fb255a1d03fe6102c4af65da4ea74e78 = L.marker(
+                [49.459, 1.064],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_fb255a1d03fe6102c4af65da4ea74e78.bindTooltip(
+                `<div>
+                     Rouen
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_da3cc4232bf9e051d9f227b36f34aa15 = L.marker(
+                [49.496, 0.129],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_da3cc4232bf9e051d9f227b36f34aa15.bindTooltip(
+                `<div>
+                     Le Havre
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2d39b9ce65dbfdcf88063ed4919e929f = L.marker(
+                [48.839, 2.587],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_2d39b9ce65dbfdcf88063ed4919e929f.bindTooltip(
+                `<div>
+                     Université Gustave Eiffel (UGE)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_076cd00b877ea002da6ede6551d8db44 = L.marker(
+                [48.804, 2.13],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_076cd00b877ea002da6ede6551d8db44.bindTooltip(
+                `<div>
+                     Versailles Saint-Quentin-en-Yvelines
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6f20b32ac20c135669fe3b333b667537 = L.marker(
+                [49.559, 3.612],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_6f20b32ac20c135669fe3b333b667537.bindTooltip(
+                `<div>
+                     Amiens - Picardie Jules-Verne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1bd2e90010e40603a9a98e2d9831f993 = L.marker(
+                [46.569, 0.383],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_1bd2e90010e40603a9a98e2d9831f993.bindTooltip(
+                `<div>
+                     Poitiers
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_92e734f4dad7918df29a69c0492556e7 = L.marker(
+                [45.826, 1.258],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_92e734f4dad7918df29a69c0492556e7.bindTooltip(
+                `<div>
+                     Limoges
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_846a708258d82cb224f021f04bad69ad = L.marker(
+                [47.589, 6.838],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_846a708258d82cb224f021f04bad69ad.bindTooltip(
+                `<div>
+                     Université de technologie de Belfort-Montbéliard
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c6c9cf110a0b1afa8aa3bcf88aff3c5a = L.marker(
+                [48.709, 2.166],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_c6c9cf110a0b1afa8aa3bcf88aff3c5a.bindTooltip(
+                `<div>
+                     Université Paris-Saclay
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1592d2f9288c489a3d614ac1571070ea = L.marker(
+                [48.903, 2.238],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_1592d2f9288c489a3d614ac1571070ea.bindTooltip(
+                `<div>
+                     Paris Nanterre
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d51494a2a14a1f14b4f97c23f7822aa9 = L.marker(
+                [48.907, 2.365],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_d51494a2a14a1f14b4f97c23f7822aa9.bindTooltip(
+                `<div>
+                     Université Sorbonne Paris Nord
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b5598e48c43646c0be493fe18c17352b = L.marker(
+                [48.944, 2.364],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_b5598e48c43646c0be493fe18c17352b.bindTooltip(
+                `<div>
+                     Paris 8 - Vincennes Saint-Denis
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e743075c43dbaa6c9d7b315e8df6ffbb = L.marker(
+                [48.788, 2.442],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_e743075c43dbaa6c9d7b315e8df6ffbb.bindTooltip(
+                `<div>
+                     Paris-Est Créteil
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9435f5d9c7ef71a1a7114cc265ca061c = L.marker(
+                [49.039, 2.074],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_9435f5d9c7ef71a1a7114cc265ca061c.bindTooltip(
+                `<div>
+                     CY Cergy Paris Université
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_fa0b47b08b09c7f10bfc556ef1fe9a5a = L.marker(
+                [42.163, 9.159],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_fa0b47b08b09c7f10bfc556ef1fe9a5a.bindTooltip(
+                `<div>
+                     Corse Pasquale Paoli
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cfcaf3f2916078be63544950d5800bcd = L.marker(
+                [14.644, -61.1],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_cfcaf3f2916078be63544950d5800bcd.bindTooltip(
+                `<div>
+                     Antilles
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_66fc2157e751e1165c7ca757b5847541 = L.marker(
+                [4.938, -52.317],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_66fc2157e751e1165c7ca757b5847541.bindTooltip(
+                `<div>
+                     Guyane
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d1482f8d6cf3429931bf9e608da42eee = L.marker(
+                [-20.901, 55.485],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_d1482f8d6cf3429931bf9e608da42eee.bindTooltip(
+                `<div>
+                     La Réunion
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c77f99d59ef0c460a50674cc7f102602 = L.marker(
+                [-17.576, -149.609],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_c77f99d59ef0c460a50674cc7f102602.bindTooltip(
+                `<div>
+                     Polynésie Française
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_fc0fea2a8dec47c37256615d5de0b268 = L.marker(
+                [43.712, 7.265],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_fc0fea2a8dec47c37256615d5de0b268.bindTooltip(
+                `<div>
+                     Université Côte d'Azur (UCA)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_93720604156b9f6e2499acfa52f3970c = L.marker(
+                [48.299, 4.083],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_93720604156b9f6e2499acfa52f3970c.bindTooltip(
+                `<div>
+                     Université de technologie de Troyes
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0b9fceb0c62fd424552a9778f783f3f8 = L.marker(
+                [43.519, 5.447],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_0b9fceb0c62fd424552a9778f783f3f8.bindTooltip(
+                `<div>
+                     Aix-Marseille
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5d1d160d6422d00ca8e32473eaa3fc7f = L.marker(
+                [49.212, -0.368],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_5d1d160d6422d00ca8e32473eaa3fc7f.bindTooltip(
+                `<div>
+                     Caen Normandie
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_1fd761381cf97f352123edc38fe327aa = L.marker(
+                [46.147, -1.155],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_1fd761381cf97f352123edc38fe327aa.bindTooltip(
+                `<div>
+                     La Rochelle
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2af351ea5fec0cdceb206fdd21716b65 = L.marker(
+                [47.31, 5.075],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_2af351ea5fec0cdceb206fdd21716b65.bindTooltip(
+                `<div>
+                     Dijon - Bourgogne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0d6568cd4732be4acf5b85721022e158 = L.marker(
+                [47.245, 5.987],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_0d6568cd4732be4acf5b85721022e158.bindTooltip(
+                `<div>
+                     Besançon - Franche-Comté
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_72921cd6d23b9ab303c20946dc0746fd = L.marker(
+                [47.245, 5.99],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_72921cd6d23b9ab303c20946dc0746fd.bindTooltip(
+                `<div>
+                     COMUE UBFC
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_08c73dd8f820eaf7650f6135996f8ab4 = L.marker(
+                [48.398, -4.51],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_08c73dd8f820eaf7650f6135996f8ab4.bindTooltip(
+                `<div>
+                     Brest - Bretagne occidentale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_92d8a7daa0296d1b2d8e15e96cc925a1 = L.marker(
+                [43.843, 4.356],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_92d8a7daa0296d1b2d8e15e96cc925a1.bindTooltip(
+                `<div>
+                     Nîmes
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_81ff5a0cf1bbde52d47d7068f9580d24 = L.marker(
+                [43.606, 1.438],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_81ff5a0cf1bbde52d47d7068f9580d24.bindTooltip(
+                `<div>
+                     Université Toulouse Capitole
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_202f08748ccb7618f338366460793539 = L.marker(
+                [43.564, 1.458],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_202f08748ccb7618f338366460793539.bindTooltip(
+                `<div>
+                     Toulouse 3 - Paul Sabatier
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5fcf63728b8bb43cb89907643d5b8b80 = L.marker(
+                [44.804, -0.606],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_5fcf63728b8bb43cb89907643d5b8b80.bindTooltip(
+                `<div>
+                     Bordeaux
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f004c659eb951c7ad3ecd7c9ee2df993 = L.marker(
+                [43.633, 3.87],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_f004c659eb951c7ad3ecd7c9ee2df993.bindTooltip(
+                `<div>
+                     Montpellier 3 - Paul-Valéry
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2d62619e8f87916d7e83b604ccdcb174 = L.marker(
+                [43.622, 3.861],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_2d62619e8f87916d7e83b604ccdcb174.bindTooltip(
+                `<div>
+                     Université de Montpellier
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_309b40800328a8c98a60502d37dbaef3 = L.marker(
+                [48.118, -1.636],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_309b40800328a8c98a60502d37dbaef3.bindTooltip(
+                `<div>
+                     Université de Rennes
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0dd0625d6f7d0a22307f267054b8b1a0 = L.marker(
+                [48.126, -1.711],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_0dd0625d6f7d0a22307f267054b8b1a0.bindTooltip(
+                `<div>
+                     Rennes 2
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_43bf74cb302064558363966b631091f7 = L.marker(
+                [45.191, 5.767],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_43bf74cb302064558363966b631091f7.bindTooltip(
+                `<div>
+                     Université Grenoble Alpes (UGA)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f7011b4364efbe814cfa422f041d0a3d = L.marker(
+                [45.426, 4.392],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_f7011b4364efbe814cfa422f041d0a3d.bindTooltip(
+                `<div>
+                     Saint-Etienne - Jean Monnet
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_18c4b69eea95b22b2376f2dd1aaeee00 = L.marker(
+                [47.843, 1.937],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_18c4b69eea95b22b2376f2dd1aaeee00.bindTooltip(
+                `<div>
+                     Orléans
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0bc94bb67078b1ac3b2e625f3af3793b = L.marker(
+                [47.486, -0.554],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_0bc94bb67078b1ac3b2e625f3af3793b.bindTooltip(
+                `<div>
+                     Angers
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d3a9b05ec3baa5fbe9e39872e1ebeef8 = L.marker(
+                [49.255, 4.04],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_d3a9b05ec3baa5fbe9e39872e1ebeef8.bindTooltip(
+                `<div>
+                     Reims - Champagne Ardenne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6eef3214287274973d001ee5c734d396 = L.marker(
+                [49.095, 6.23],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_6eef3214287274973d001ee5c734d396.bindTooltip(
+                `<div>
+                     Lorraine
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cb420855b68077997e1b89adadbd380a = L.marker(
+                [47.747, -3.393],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_cb420855b68077997e1b89adadbd380a.bindTooltip(
+                `<div>
+                     Bretagne-Sud
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_92135f95bfdc9d3e6e28e874f0732b32 = L.marker(
+                [50.328, 3.514],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_92135f95bfdc9d3e6e28e874f0732b32.bindTooltip(
+                `<div>
+                     Université Polytechnique Hauts-de-France (UPHF)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cc72ab2b8490eecd39a631ff6a83c195 = L.marker(
+                [51.039, 2.369],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_cc72ab2b8490eecd39a631ff6a83c195.bindTooltip(
+                `<div>
+                     Littoral - Côte d'Opale
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_70890bf1ca9c863b7c8dd3854624f036 = L.marker(
+                [50.631, 3.075],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_70890bf1ca9c863b7c8dd3854624f036.bindTooltip(
+                `<div>
+                     Université de Lille
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e8d45db4f4a31bdd51c70663865709aa = L.marker(
+                [50.281, 2.787],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_e8d45db4f4a31bdd51c70663865709aa.bindTooltip(
+                `<div>
+                     Artois
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9df7b598312e7ddbe1f0f6c765a00696 = L.marker(
+                [45.77, 3.087],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_9df7b598312e7ddbe1f0f6c765a00696.bindTooltip(
+                `<div>
+                     Université Clermont Auvergne (UCA)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5660e116acaa134c3f0950e1791e526f = L.marker(
+                [43.3139, -0.374],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_5660e116acaa134c3f0950e1791e526f.bindTooltip(
+                `<div>
+                     Pau - Pays de l'Adour
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_0c4524bbc59c3e752db6bc78c5dd6daa = L.marker(
+                [42.683, 2.9],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_0c4524bbc59c3e752db6bc78c5dd6daa.bindTooltip(
+                `<div>
+                     Perpignan - Via Domitia
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_af8aeded09546caea1ecdb684b994203 = L.marker(
+                [48.58, 7.766],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_af8aeded09546caea1ecdb684b994203.bindTooltip(
+                `<div>
+                     Strasbourg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6d634dcb692cf287fd6cdb7585669f2b = L.marker(
+                [47.732, 7.315],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_6d634dcb692cf287fd6cdb7585669f2b.bindTooltip(
+                `<div>
+                     Mulhouse - Haute Alsace
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_334cb38f7f7b6f82ac69b292108216d1 = L.marker(
+                [45.78, 4.867],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_334cb38f7f7b6f82ac69b292108216d1.bindTooltip(
+                `<div>
+                     Lyon 1 - Claude Bernard
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e0adb1dd470173065564db4c319ff5d1 = L.marker(
+                [45.751, 4.838],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_e0adb1dd470173065564db4c319ff5d1.bindTooltip(
+                `<div>
+                     Lyon 2 - Lumière
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_84dc3822e32f7d2eaab5a50ad856911b = L.marker(
+                [48.747, 4.859],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_84dc3822e32f7d2eaab5a50ad856911b.bindTooltip(
+                `<div>
+                     Lyon 3 - Jean Moulin
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cf06c2f11705bce91e77ec385935c7f7 = L.marker(
+                [48.015, 0.153],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_cf06c2f11705bce91e77ec385935c7f7.bindTooltip(
+                `<div>
+                     Le Mans
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_23b7f5e0831334907b0d8352e458cfe6 = L.marker(
+                [45.569, 5.914],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_23b7f5e0831334907b0d8352e458cfe6.bindTooltip(
+                `<div>
+                     Savoie Mont Blanc
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_29e06079d443d45dc2e5e9d60f50ac81 = L.marker(
+                [48.846, 2.344],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_29e06079d443d45dc2e5e9d60f50ac81.bindTooltip(
+                `<div>
+                     Paris 1 - Panthéon Sorbonne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_81fb2cda056c97d0b948e4f5b319ae12 = L.marker(
+                [43.137, 6.008],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_81fb2cda056c97d0b948e4f5b319ae12.bindTooltip(
+                `<div>
+                     Toulon
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cae07cf62eb3b4bb6049e4a231d47649 = L.marker(
+                [48.618, 2.307],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_cae07cf62eb3b4bb6049e4a231d47649.bindTooltip(
+                `<div>
+                     Évry-Val d'Essonne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e5e14d3e08542bcb9f5ca8cc0aebd732 = L.marker(
+                [43.578, 1.401],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_e5e14d3e08542bcb9f5ca8cc0aebd732.bindTooltip(
+                `<div>
+                     Toulouse - Jean Jaures
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_912ff47715ff6a748e8bbf939c961a2e = L.marker(
+                [44.783, -0.673],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_912ff47715ff6a748e8bbf939c961a2e.bindTooltip(
+                `<div>
+                     Bordeaux - Montaigne
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4158b5f585f741888e53a818adcafc8f = L.marker(
+                [47.59, 1.336],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_4158b5f585f741888e53a818adcafc8f.bindTooltip(
+                `<div>
+                     Tours
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_f1c944592dab3601fc259af19eab2062 = L.marker(
+                [47.244, -1.551],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_f1c944592dab3601fc259af19eab2062.bindTooltip(
+                `<div>
+                     Nantes Université
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_cf632d90dc04fc1b21a96755cb14b504 = L.marker(
+                [48.843, 2.333],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_cf632d90dc04fc1b21a96755cb14b504.bindTooltip(
+                `<div>
+                     Université Paris-Panthéon-Assas
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_448cc5d8842dc1df036e62378b7b8200 = L.marker(
+                [43.919, 2.139],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_448cc5d8842dc1df036e62378b7b8200.bindTooltip(
+                `<div>
+                     INU Jean-François Champollion
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d83b278d06eb3ea16c7d5a351bb04536 = L.marker(
+                [43.949, 4.818],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_d83b278d06eb3ea16c7d5a351bb04536.bindTooltip(
+                `<div>
+                     Avignon
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2735c8f8338d56b3f3f732f406562b12 = L.marker(
+                [48.848, 2.342],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_2735c8f8338d56b3f3f732f406562b12.bindTooltip(
+                `<div>
+                     Sorbonne Université (Sorbonne U)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_eef922fc7a5cfc509da5686b9ee4a1f0 = L.marker(
+                [48.855, 2.331],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_eef922fc7a5cfc509da5686b9ee4a1f0.bindTooltip(
+                `<div>
+                     Université Paris Cité
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_4cb62efab23d6e9300578f3ab825ea87 = L.marker(
+                [48.871, 2.274],
+                {}
+            ).addTo(map_384d216a756edee018532e0fce38d5aa);
+        
+    
+            marker_4cb62efab23d6e9300578f3ab825ea87.bindTooltip(
+                `<div>
+                     Paris - Dauphine
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>

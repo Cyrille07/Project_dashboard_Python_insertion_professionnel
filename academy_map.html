@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c37ba1a0a576014053b76ebdcfd956db {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c37ba1a0a576014053b76ebdcfd956db" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c37ba1a0a576014053b76ebdcfd956db = L.map(
+                "map_c37ba1a0a576014053b76ebdcfd956db",
+                {
+                    center: [46.539758, 2.430331],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 6,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_12f8ae6cfd4d1b38b193e86694445237 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_12f8ae6cfd4d1b38b193e86694445237.addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            var marker_5e66ea1e5d66730c022d762b86c82f74 = L.marker(
+                [48.801408, 2.130122],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_5e66ea1e5d66730c022d762b86c82f74.bindTooltip(
+                `<div>
+                     Versailles
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_e3bab565e0776c0bb5a019049b298343 = L.marker(
+                [50.62925, 3.057256],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_e3bab565e0776c0bb5a019049b298343.bindTooltip(
+                `<div>
+                     Lille
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_35c4f5de121640f82f699acf3031cdc7 = L.marker(
+                [48.8566969, 2.3514616],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_35c4f5de121640f82f699acf3031cdc7.bindTooltip(
+                `<div>
+                     Paris
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_96d9fc0994330dad20c16d9a3d762d2a = L.marker(
+                [48.7944756, 2.4616401],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_96d9fc0994330dad20c16d9a3d762d2a.bindTooltip(
+                `<div>
+                     Créteil
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2b8f5a1bacc285654de9617556dbaf8c = L.marker(
+                [48.117266, -1.677793],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_2b8f5a1bacc285654de9617556dbaf8c.bindTooltip(
+                `<div>
+                     Rennes
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2692d705e4715cf5a86924a981ab3205 = L.marker(
+                [45.7578137, 4.8320114],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_2692d705e4715cf5a86924a981ab3205.bindTooltip(
+                `<div>
+                     Lyon
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d85f1918ade795d45fb746b1de27ce95 = L.marker(
+                [47.218371, -1.553621],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_d85f1918ade795d45fb746b1de27ce95.bindTooltip(
+                `<div>
+                     Nantes
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_8ff65e9e7616b16c23a7411c2c2f3302 = L.marker(
+                [43.6112422, 3.876718],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_8ff65e9e7616b16c23a7411c2c2f3302.bindTooltip(
+                `<div>
+                     Montpellier
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_719339dea33260346894bee210166445 = L.marker(
+                [49.44323199999999, 1.099971],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_719339dea33260346894bee210166445.bindTooltip(
+                `<div>
+                     Normandie
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a137b673af9776f7fd57903c9955cfc6 = L.marker(
+                [43.604652, 1.444209],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_a137b673af9776f7fd57903c9955cfc6.bindTooltip(
+                `<div>
+                     Toulouse
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_77a78313b3aee529ddd71fd6fadfbde9 = L.marker(
+                [44.837789, -0.57918],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_77a78313b3aee529ddd71fd6fadfbde9.bindTooltip(
+                `<div>
+                     Bordeaux
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a94473b74228af1056efdaf6e1bcfdf5 = L.marker(
+                [45.188529, 5.724524],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_a94473b74228af1056efdaf6e1bcfdf5.bindTooltip(
+                `<div>
+                     Grenoble
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6c34abe690657640094064d6f7c093ee = L.marker(
+                [47.902964, 1.909251],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_6c34abe690657640094064d6f7c093ee.bindTooltip(
+                `<div>
+                     Orléans-Tours
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_ae631d7550f628353ea528c82905bc51 = L.marker(
+                [48.573405, 7.752111],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_ae631d7550f628353ea528c82905bc51.bindTooltip(
+                `<div>
+                     Strasbourg
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_616eac02cb5b8b59fd624e41a18ecb2e = L.marker(
+                [46.580224, 0.340375],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_616eac02cb5b8b59fd624e41a18ecb2e.bindTooltip(
+                `<div>
+                     Poitiers
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b0e454ef06300bc1d000420fe5eb2211 = L.marker(
+                [43.7009358, 7.2683912],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_b0e454ef06300bc1d000420fe5eb2211.bindTooltip(
+                `<div>
+                     Nice
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6c2fe4093782932ad601e8fb78e781fe = L.marker(
+                [43.529742, 5.447427],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_6c2fe4093782932ad601e8fb78e781fe.bindTooltip(
+                `<div>
+                     Aix-Marseille
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_2326caa9942561aa2fc39408c3b54314 = L.marker(
+                [49.258329, 4.031696],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_2326caa9942561aa2fc39408c3b54314.bindTooltip(
+                `<div>
+                     Reims
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b2e46b97865ce76e4a6042ddde0d9dbb = L.marker(
+                [47.243087, 6.0240539],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_b2e46b97865ce76e4a6042ddde0d9dbb.bindTooltip(
+                `<div>
+                     Besançon
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_59ba8f4490ba4ac3f4ab981fa64e30e0 = L.marker(
+                [45.777222, 3.082],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_59ba8f4490ba4ac3f4ab981fa64e30e0.bindTooltip(
+                `<div>
+                     Clermont-Ferrand
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_fc735aa8be75e3a2a29a879982229f33 = L.marker(
+                [47.322047, 5.04148],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_fc735aa8be75e3a2a29a879982229f33.bindTooltip(
+                `<div>
+                     Dijon
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6881315faf1bd041c4e620e8a34c4a93 = L.marker(
+                [48.692054, 6.184417],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_6881315faf1bd041c4e620e8a34c4a93.bindTooltip(
+                `<div>
+                     Nancy-Metz
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a51133d8bb662ae3a0793b68593d9698 = L.marker(
+                [49.895084, 2.302593],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_a51133d8bb662ae3a0793b68593d9698.bindTooltip(
+                `<div>
+                     Amiens
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3135cd6bceb58cc59c1d52f82f430f0d = L.marker(
+                [-21.115141, 55.536384],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_3135cd6bceb58cc59c1d52f82f430f0d.bindTooltip(
+                `<div>
+                     La Réunion
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_076e5e135eb684abcbfd42ff544cfb36 = L.marker(
+                [45.834258, 1.261105],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_076e5e135eb684abcbfd42ff544cfb36.bindTooltip(
+                `<div>
+                     Limoges
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_177178e64c30dc2f4d552f1728b53eea = L.marker(
+                [42.0396042, 9.0128926],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_177178e64c30dc2f4d552f1728b53eea.bindTooltip(
+                `<div>
+                     Corse
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_458710db8d6bbb7c1fc4ac978192634c = L.marker(
+                [16.265, -61.551],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_458710db8d6bbb7c1fc4ac978192634c.bindTooltip(
+                `<div>
+                     Guadeloupe
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_264a76e14e9f55a6886928ac928805a2 = L.marker(
+                [-17.679742, -149.406843],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_264a76e14e9f55a6886928ac928805a2.bindTooltip(
+                `<div>
+                     Polynésie Française
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_292880ae490e6cc4e7c36577ad399be8 = L.marker(
+                [3.933889, -53.125782],
+                {}
+            ).addTo(map_c37ba1a0a576014053b76ebdcfd956db);
+        
+    
+            marker_292880ae490e6cc4e7c36577ad399be8.bindTooltip(
+                `<div>
+                     Guyane
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
